@@ -1,19 +1,19 @@
 {
  "digest": "2027-01-01",
  "sources": {
-  "ikman_more": "2027-01-01T15:44:00+05:30",
-  "ikman_search": "2027-01-01T15:44:00+05:30",
+  "ikman_more": "2027-01-01T23:59:00+05:30",
+  "ikman_search": "2027-01-01T23:59:00+05:30",
   "linkedin": "2027-01-01T03:21:00+05:30",
-  "linkedin_remote": "2027-01-01T15:44:00+05:30",
-  "remote_jobs": "2027-01-01T15:44:00+05:30",
-  "remotive": "2027-01-01T08:11:00+05:30",
-  "rooster_more": "2027-01-01T15:44:00+05:30",
-  "topjobs_more": "2027-01-01T15:44:00+05:30",
-  "university_pages": "2027-01-01T15:44:00+05:30"
+  "linkedin_remote": "2027-01-01T23:59:00+05:30",
+  "remote_jobs": "2027-01-01T23:59:00+05:30",
+  "remotive": "2027-01-01T23:59:00+05:30",
+  "rooster_more": "2027-01-01T23:59:00+05:30",
+  "topjobs_more": "2027-01-01T23:59:00+05:30",
+  "university_pages": "2027-01-01T23:59:00+05:30"
  },
  "ai": {
   "day": "2027-01-01",
-  "calls": 5
+  "calls": 6
  },
  "deferred": {
   "ITPro.lk:https://itpro.lk/job/16266/ai-engineer-intern-at-kaizens-group/": [
